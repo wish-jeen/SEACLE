@@ -369,7 +369,7 @@ body {
     left: 0;
     top: 80px;
     width: 100%;
-    z-index: 99;
+    z-index: 999;
     background-color: #EAF5F3;
     padding: 30px 0px 50px 200px;
     font-family: 'Isamanru';
@@ -996,4 +996,5 @@ transition: transform ease-in-out 0.5s ;
     text-align: center;
     padding-top: 85px;
     font-size: 14px;
+
 }
