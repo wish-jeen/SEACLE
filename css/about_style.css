@@ -1,0 +1,999 @@
+@charset "utf-8";
+
+/* webfont */
+/*이사만루*/
+@font-face {
+    font-family: 'Isamanru';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-10@1.0/GongGothicLight.woff') format('woff');
+    font-weight: 300;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Isamanru';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-10@1.0/GongGothicMedium.woff') format('woff');
+    font-weight: normal;
+    font-display: swap;
+}
+
+/* 롯데리아 촵땡겨체 */
+@font-face {
+    font-family: 'LotteriaChwapttaenggyeo';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2302@1.0/LOTTERIACHAB.woff2') format('woff2');
+    font-weight: normal;
+    font-display: swap;
+}
+
+html,
+body,
+div,
+span,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+em,
+img,
+small,
+strong,
+b,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tr,
+th,
+td,
+article,
+aside,
+footer,
+header,
+nav,
+section,
+summary,
+video,
+* {
+    padding: 0;
+    margin: 0;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+html,
+body {
+    /* Prevent font scaling in landscape */
+
+    -webkit-text-size-adjust: none;
+    /*Chrome, Safari, newer versions of Opera*/
+
+    -moz-text-size-adjust: none;
+    /*Firefox*/
+
+    -ms-text-size-adjust: none;
+    /*Ie*/
+
+    -o-text-size-adjust: none;
+    /*old versions of Opera*/
+}
+
+body {
+    font-family: "Pretendard Variable";
+    font-size: 16px;
+    font-weight: normal;
+    line-height: 1.5;
+    color: #262626;
+    background-color: #FFFCF4;
+}
+
+#wrap {
+    min-width: 1400px;
+    overflow: hidden;
+}
+
+/* top_btn */
+.top_btn {
+    position: fixed;
+    right: 20px;
+    bottom: 50px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #0DBFDB;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 100;
+}
+
+#header {
+    background-color: white;
+    font-size: 18px;
+}
+
+.nav {
+    width: 1320px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    height: 80px;
+    align-items: center;
+    /* position: relative; */
+}
+
+.logo {
+    margin-top: 8px;
+}
+
+.gnb_wrap,
+.util_wrap {
+    display: flex;
+    align-items: center;
+}
+
+.gnb {
+    display: flex;
+    position: relative;
+    width: 550px;
+    margin: 30px 51px;
+}
+
+.gnb li {
+    width: 25%;
+    text-align: center;
+    position: relative;
+}
+
+.gnb li a {
+    display: block;
+}
+
+.gnb li a:hover {
+    color: #0DBFDB;
+}
+
+.SMN_effect-34 a:before,
+.SMN_effect-34 a span:before,
+.SMN_effect-34 a:after,
+.SMN_effect-34 a span:after {
+    content: "";
+    position: absolute;
+}
+
+.SMN_effect-34 a:before,
+.SMN_effect-34 a span:before {
+    top: -webkit-calc(50% - .3em);
+    top: calc(50% - .3em);
+    left: -.25em;
+    width: .5em;
+    height: .5em;
+    opacity: 0;
+    -webkit-transform: translate3d(-.6em, 0, 0) rotate(45deg);
+    transform: translate3d(-.6em, 0, 0) rotate(45deg)
+}
+
+.SMN_effect-34 a:after,
+.SMN_effect-34 a span:after {
+    bottom: -webkit-calc(50% - .35em);
+    bottom: calc(50% - .35em);
+    right: -.25em;
+    width: .5em;
+    height: .5em;
+    opacity: 0;
+    -webkit-transform: translate3d(.6em, 0, 0) rotate(45deg);
+    transform: translate3d(.6em, 0, 0) rotate(45deg)
+}
+
+.SMN_effect-34 a:before,
+.SMN_effect-34 a:after {
+    -webkit-transition: -webkit-transform .3s ease-out, opacity .3s;
+    transition: transform .3s ease-out, opacity .3s
+}
+
+.SMN_effect-34 a span:before,
+.SMN_effect-34 a span:after {
+    -webkit-transition: -webkit-transform .3s ease-out .15s, opacity 0s .05s;
+    transition: transform .3s ease-out .15s, opacity 0s .05s
+}
+
+.SMN_effect-34 a:hover {
+    overflow: visible
+}
+
+.SMN_effect-34 a:hover:before,
+.SMN_effect-34 a:hover span:before {
+    -webkit-transform: translate3d(0, 0, 0) rotate(45deg);
+    transform: translate3d(0, 0, 0) rotate(45deg);
+    opacity: 1
+}
+
+.SMN_effect-34 a:hover:after,
+.SMN_effect-34 a:hover span:after {
+    -webkit-transform: translate3d(0, 0, 0) rotate(45deg);
+    transform: translate3d(0, 0, 0) rotate(45deg);
+    opacity: 1
+}
+
+.SMN_effect-34 a:before,
+.SMN_effect-34 a span:before {
+    border-right: .15em solid rgba(42, 164, 185, 0.4);
+    border-top: .15em solid rgba(42, 164, 185, 0.4);
+}
+
+.SMN_effect-34 a:after,
+.SMN_effect-34 a span:after {
+    border-left: .15em solid rgba(42, 164, 185, 0.4);
+    border-bottom: .15em solid rgba(42, 164, 185, 0.4);
+}
+
+.link_icon {
+    display: flex;
+    align-items: center;
+}
+
+.link_icon li {
+    margin: 3px 12px 0;
+}
+
+
+.link_icon li a:hover .pulsate-fwd {
+    -webkit-animation: pulsate-fwd 0.5s ease-in-out infinite both;
+    animation: pulsate-fwd 0.5s ease-in-out infinite both;
+}
+
+/* ----------------------------------------------
+ * Generated by Animista on 2026-2-5 11:58:16
+ * Licensed under FreeBSD License.
+ * See http://animista.net/license for more info. 
+ * w: http://animista.net, t: @cssanimista
+ * ---------------------------------------------- */
+
+/**
+ * ----------------------------------------
+ * animation pulsate-fwd
+ * ----------------------------------------
+ */
+@-webkit-keyframes pulsate-fwd {
+    0% {
+        -webkit-transform: scale(1);
+        transform: scale(1);
+    }
+
+    50% {
+        -webkit-transform: scale(1.1);
+        transform: scale(1.1);
+    }
+
+    100% {
+        -webkit-transform: scale(1);
+        transform: scale(1);
+    }
+}
+
+@keyframes pulsate-fwd {
+    0% {
+        -webkit-transform: scale(1);
+        transform: scale(1);
+    }
+
+    50% {
+        -webkit-transform: scale(1.1);
+        transform: scale(1.1);
+    }
+
+    100% {
+        -webkit-transform: scale(1);
+        transform: scale(1);
+    }
+}
+
+
+.language {
+    display: flex;
+    margin-left: 40px;
+}
+
+.language li::before {
+    content: '';
+    display: inline-block;
+    width: 1px;
+    height: 16px;
+    background-color: #262626;
+    margin: 0 10px;
+    vertical-align: -1px;
+}
+
+.language li:nth-child(1)::before {
+    display: none;
+}
+
+/* indicator */
+.gnb li.indicator {
+    position: absolute;
+    left: 0;
+    top: 51px;
+    width: 25%;
+    height: 3px;
+    background-color: #0DBFDB;
+    opacity: 0;
+    transform: translateX(0);
+    transition: transform 0.4s ease, opacity 0.1s;
+}
+
+.gnb li:nth-child(1).on~li.indicator {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.gnb li:nth-child(2).on~li.indicator {
+    transform: translateX(100%);
+    opacity: 1;
+}
+
+.gnb li:nth-child(3).on~li.indicator {
+    transform: translateX(200%);
+    opacity: 1;
+}
+
+.gnb li:nth-child(4).on~li.indicator {
+    transform: translateX(300%);
+    opacity: 1;
+}
+
+/* submenu */
+.submenu {
+    position: absolute;
+    left: 0;
+    top: 80px;
+    width: 100%;
+    z-index: 99;
+    background-color: #EAF5F3;
+    padding: 30px 0px 50px 200px;
+    font-family: 'Isamanru';
+    font-size: 12px;
+    font-weight: 300;
+    box-sizing: border-box;
+}
+
+.inner_submenu {
+    background-color: #EAF5F3;
+    display: flex;
+    justify-content: flex-start;
+    width: 1320px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    padding-left: 100px;
+}
+
+.center {
+    display: flex;
+    text-align: center;
+    width: 550px;
+
+}
+
+.center ul {
+    width: 25%;
+    text-align: center;
+}
+
+.center ul li a {
+    display: block;
+    background-color: #EAF5F3;
+    padding: 0px 25px 20px;
+}
+
+.center ul li a:hover {
+    color: #0DBFDB;
+}
+
+
+/* about */
+#about {
+    margin: 0 auto;
+    width: 1320px;
+    position: relative;
+}
+
+.about_text {
+    z-index: 99;
+    position: absolute;
+    left: 412px;
+    top: 114px;
+    color: #ffffff;
+    text-align: right;
+    text-shadow: 0 0 7px rgba(8, 28, 32, 0.7);
+}
+
+.about_slogan {
+    font-family: 'NanumGothicCoding';
+    font-weight: 500;
+    font-size: 30px;
+}
+
+.about_text span {
+    font-size: 24px;
+    font-weight: 300;
+    padding-right: 20px;
+}
+
+
+
+/* section-1 */
+#section1 {
+    position: relative;
+    width: 1320px;
+    margin: 0 auto;
+    height: 1830px;
+
+}
+
+/* svg-animation-s */
+.heart_line svg {
+    width: 1980px;
+    height: auto;
+    position: absolute;
+    right: -501px;
+    top: 140px; 
+}
+
+.heart_line path {
+    stroke-dasharray: 5000;
+    stroke-dashoffset: 5000;
+    /* 처음엔 선이 안 보이게 설정 */
+    stroke: url(#SVGID_1_);
+    stroke-width: 20;
+    stroke-linecap: round;
+    fill: none;
+    transition: stroke-dashoffset 9s ease-out;
+}
+
+.heart_line.visible path {
+    stroke-dashoffset: 0;
+}
+
+/* svg-animation-e */
+
+
+.story {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 220px;
+}
+
+.section_text {
+    text-align: center;
+    padding-bottom: 100px;
+}
+
+#section1 h3,#section2 h3,#section3 h3 {
+    font-family: 'NanumGothicCoding';
+    font-weight: bold;
+    font-size: 32px;
+    padding-top: 100px;
+}
+
+/* text-effect-s*/
+/* text-effect-e*/
+
+.story {
+    width: 1201px;
+    margin: 0 auto;
+    padding-top: 22px;
+}
+
+.about_1,
+.about_2,
+.about_3 {
+    display: flex;
+    margin-bottom: 80px;
+    justify-content: space-between;
+}
+
+.about_img img {
+    display: block;
+    border-radius: 30px;
+    width: 100%;
+}
+
+.story_text {
+    position: relative;
+}
+
+.number {
+    font-family: 'Isamanru';
+    font-weight: lighter;
+    font-size: 200px;
+}
+
+.number1 {
+    color: #ECEDB0;
+    position: absolute;
+    left: 95px;
+    top: -52px;
+}
+
+.story_info1 {
+    padding-top: 171px;
+    padding-right: 190px;
+}
+
+.number_title {
+    font-family: 'NanumGothicCodingBold';
+    font-size: 22px;
+    color: #073641;
+    padding-bottom: 27px;
+
+}
+
+.number_text {
+    line-height: 25px;
+}
+
+.number2 {
+    color: #AAE6BD;
+    position: absolute;
+    right: 27px;
+    top: -52px;
+    letter-spacing: -7%;
+}
+
+.story_info2 {
+    text-align: right;
+    padding-top: 175px;
+    padding-left: 80px;
+}
+
+.number3 {
+    color: #45DCD1;
+    position: absolute;
+    left: 95px;
+    top: -52px;
+    letter-spacing: -7%;
+}
+
+.story_info3 {
+    padding-top: 172px;
+    padding-right: 219px;
+}
+
+.story_end {
+    padding-top: 1462px;
+    text-align: center;
+    font-size: 18px;
+    line-height: 27px;
+}
+
+.story_end strong {
+    font-family: 'NanumGothicCodingBold';
+    font-size: 24px;
+    color: #073641;
+    display: block;
+    padding-top: 16px;
+}
+
+/* text-scroll-ani-s */
+.end_title {
+    position: relative;
+}
+
+.end_title strong {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+
+}
+
+.end_title>p {
+    position: absolute;
+    top: 28px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 26px;
+    background-color: #0DBFDB;
+    transition: width 1s ease-in-out;
+    z-index: 1;
+}
+
+.end_title p.animate {
+    width: 500px;
+}
+
+/* text-scroll-ani-e */
+
+
+/* section-2 */
+
+#section2 {
+    width: 1320px;
+    margin: 0 auto;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.des_text {
+    padding-top: 24px;
+}
+
+
+/* section-3 */
+
+#section3 {
+    width: 1050px;
+    margin: 0 auto;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section_text2 h3{
+margin-bottom: 55px;
+}
+
+.sig_color {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.sig_color li {
+    position: relative;
+    width: 33.3%;
+    text-align: center;
+}
+
+.sig_img {
+    border-radius: 50%;
+}
+
+.sig_img:hover{
+transform: scale(1.1);
+transition: transform ease-in-out 0.5s ;
+}
+
+.sig_color .circle {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    position: absolute;
+    right: 48px;
+    bottom: 118px;
+}
+
+.sig_color .circle1 {
+    background-color: #0DBFDB;
+}
+
+.sig_color .circle2 {
+    background-color: #FFC93B;
+}
+
+.sig_color .circle3 {
+    background-color: #EDF4F9;
+    border: 1px #C8C9CD solid;
+}
+
+/* effect-s */
+
+.circle:hover{
+    animation: jello-horizontal 0.9s both;
+}
+
+/* ----------------------------------------------
+ * Generated by Animista on 2026-2-27 16:53:4
+ * Licensed under FreeBSD License.
+ * See http://animista.net/license for more info. 
+ * w: http://animista.net, t: @cssanimista
+ * ---------------------------------------------- */
+
+/**
+ * ----------------------------------------
+ * animation jello-horizontal
+ * ----------------------------------------
+ */
+@keyframes jello-horizontal {
+  0% {
+    transform: scale3d(1, 1, 1);
+  }
+  30% {
+    transform: scale3d(1.25, 0.75, 1);
+  }
+  40% {
+    transform: scale3d(0.75, 1.25, 1);
+  }
+  50% {
+    transform: scale3d(1.15, 0.85, 1);
+  }
+  65% {
+    transform: scale3d(0.95, 1.05, 1);
+  }
+  75% {
+    transform: scale3d(1.05, 0.95, 1);
+  }
+  100% {
+    transform: scale3d(1, 1, 1);
+  }
+}
+/* effect-e */
+
+.color_info {
+    padding-top: 25px;
+}
+
+.color_info span {
+    padding-bottom: 16px;
+    display: block;
+    font-family: 'Isamanru';
+    font-weight: 300;
+    font-size: 20px;
+}
+
+.sig_blue span {
+    color: #1D5C7C;
+}
+
+.sig_yellow span {
+    color: #F5AE29;
+}
+
+.sig_white span {
+    color: #9FA5AC;
+}
+
+.color_text {
+    font-size: 14px;
+}
+
+
+/* footer */
+/* wave_bg */
+.wave-wrapper {
+    overflow-x: hidden;
+}
+
+.top-section {
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.wave-container {
+    width: 100%;
+    height: 86px;
+    overflow: hidden;
+    line-height: 0;
+    margin-top: -200px;
+    /* 상단 섹션과 살짝 겹치게 처리 */
+}
+
+.wave-container svg {
+    width: 200%;
+    height: 100%;
+}
+
+.wave-parallax {
+    animation: move-wave 10s linear infinite;
+}
+
+@keyframes move-wave {
+    0% {
+        transform: translate3d(0, 0, 0);
+    }
+
+    100% {
+        transform: translate3d(-900px, 0, 0);
+    }
+}
+
+.bottom-section {
+    background: linear-gradient(to bottom, #f7f8d1, #6ac5cb);
+    height: 1100px;
+    overflow: hidden;
+}
+
+.bottom-section2 {
+    background: linear-gradient(to bottom, #f7f8d1, #6ac5cb);
+    height: 630px;
+    overflow: hidden;
+}
+
+.bubbles-video.other-benefits.home-02 {
+    opacity: .30;
+}
+
+.bubbles-video {
+    z-index: 5;
+    opacity: .24;
+    mix-blend-mode: color-burn;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0%;
+}
+
+.bubbles-video video {
+    width: 100%;
+}
+
+.w-background-video {
+    color: #fff;
+    height: 1000px !important;
+    position: relative;
+    overflow: hidden;
+}
+
+#footer {
+    position: relative;
+}
+
+.footer_wrap {
+    position: absolute;
+    left: 50%;
+    top: 150px;
+    transform: translateX(-50%);
+    z-index: 99;
+}
+
+.footer_inner {
+    width: 1320px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.footer_icon {
+    text-align: left;
+    color: #ffffff;
+    text-shadow: 0 0 5px rgba(17, 142, 164, 0.479);
+}
+
+.footer_slogan {
+    font-family: 'Isamanru';
+    font-weight: lighter;
+    font-size: 20px;
+    padding-bottom: 44px;
+}
+
+.footer_sns {
+    display: flex;
+    padding-bottom: 5px;
+    filter: drop-shadow(0 0 8px rgba(25, 108, 123, 0.336));
+}
+
+#footer .footer_icon h3 {
+    text-shadow: 0 0 8px rgba(25, 108, 123, 0.59);
+    font-family: 'Isamanru';
+    font-weight: lighter;
+    font-size: 18px;
+    padding-bottom: 49px;
+}
+
+
+.footer_sns li:hover .jello-horizontal {
+    -webkit-animation: jello-horizontal 0.5s both;
+    animation: jello-horizontal 0.5s both;
+}
+
+
+/* ----------------------------------------------
+ * Generated by Animista on 2026-2-5 11:34:39
+ * Licensed under FreeBSD License.
+ * See http://animista.net/license for more info. 
+ * w: http://animista.net, t: @cssanimista
+ * ---------------------------------------------- */
+
+/**
+ * ----------------------------------------
+ * animation jello-horizontal
+ * ----------------------------------------
+ */
+@-webkit-keyframes jello-horizontal {
+    0% {
+        -webkit-transform: scale3d(1, 1, 1);
+        transform: scale3d(1, 1, 1);
+    }
+
+    30% {
+        -webkit-transform: scale3d(1.25, 0.75, 1);
+        transform: scale3d(1.25, 0.75, 1);
+    }
+
+    40% {
+        -webkit-transform: scale3d(0.75, 1.25, 1);
+        transform: scale3d(0.75, 1.25, 1);
+    }
+
+    50% {
+        -webkit-transform: scale3d(1.15, 0.85, 1);
+        transform: scale3d(1.15, 0.85, 1);
+    }
+
+    65% {
+        -webkit-transform: scale3d(0.95, 1.05, 1);
+        transform: scale3d(0.95, 1.05, 1);
+    }
+
+    75% {
+        -webkit-transform: scale3d(1.05, 0.95, 1);
+        transform: scale3d(1.05, 0.95, 1);
+    }
+
+    100% {
+        -webkit-transform: scale3d(1, 1, 1);
+        transform: scale3d(1, 1, 1);
+    }
+}
+
+/* animation-e */
+
+.footer_sns li {
+    padding-right: 20px;
+}
+
+.footer_sns li a {
+    display: block;
+    text-shadow: rgba(25, 108, 123, 0.59) 0 0 8px;
+}
+
+.footer_icon h3 {
+    text-shadow: 0 0 8px rgba(25, 108, 123, 0.59);
+}
+
+.footer_link {
+    display: flex;
+    width: 750px;
+    justify-content: space-between;
+    padding-top: 70px;
+    color: #073641;
+    font-family: 'Isamanru';
+    font-weight: lighter;
+    font-size: 15px;
+}
+
+.footer_link li strong {
+    font-family: "Pretendard Variable";
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.footer_link li {
+    padding-bottom: 35px;
+}
+
+.footer_link li a:hover {
+    color: #6ac5cb;
+}
+
+.footer_wrap p {
+    text-align: center;
+    padding-top: 85px;
+    font-size: 14px;
+}

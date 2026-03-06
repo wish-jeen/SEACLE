@@ -1,0 +1,9 @@
+$(".a_text").hide();
+$(".a_btn").hide();
+$(".q_text").click(function(){
+    $(this).next().slideToggle()
+    $(this).parent().toggleClass("bg")
+    $(this).toggleClass("bg_yellow")
+    $(this).children().children(".a_btn").toggle();
+     $(this).children().children(".q_btn").toggle();
+});
